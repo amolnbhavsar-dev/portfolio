@@ -46,7 +46,10 @@
     @media(max-width:850px){.carousel-shell{padding:0 42px}.work-card{flex-basis:235px;width:235px}}
     @media(max-width:620px){.carousel-shell{padding:0 30px}.work-grid{gap:11px}.work-card{flex-basis:205px;width:205px}.carousel-arrow{width:32px;height:32px;font-size:1.35rem;top:37%}}
 
-  </style>
+  
+    /* Curated portfolio sections */
+    .project-group{margin-top:48px}.project-heading{display:flex;justify-content:space-between;align-items:end;gap:24px;margin:0 0 16px}.project-heading h3{font:800 clamp(1.45rem,3vw,2rem)/1.15 Manrope;letter-spacing:-.045em;margin:8px 0 0}.project-heading p{max-width:420px;color:var(--muted);font-size:.82rem;margin:0}.intro-feature{margin:24px 0 44px}.intro-card-wrap{max-width:280px}.intro-card-wrap .work-card{width:100%;max-width:280px}.intro-card-wrap .work-grid{width:100%;min-width:0}.project-group .carousel-shell{padding:0 42px}.project-group .work-grid{width:max-content;min-width:100%}.project-group .work-card{flex-basis:250px;width:250px}.project-group .carousel-arrow{top:38%}@media(max-width:700px){.project-heading{display:block}.project-heading p{margin-top:8px}.project-group{margin-top:38px}.project-group .carousel-shell{padding:0 28px}.project-group .work-card{flex-basis:220px;width:220px}.intro-card-wrap{max-width:250px}}
+</style>
 </head>
 <body>
   <header class="nav">
@@ -81,13 +84,8 @@
     </div></section>
 
     <section class="section" id="work"><div class="wrap">
-      <div class="section-head reveal"><div><div class="eyebrow">Selected projects</div><h2>Work that speaks<br><span class="gold">for itself.</span></h2></div><p>A selection of video, motion and AI-led work. Replace the sample project links below with your final public video URLs before publishing.</p></div>
-      <div class="filters reveal" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all">All Work</button><button class="filter" data-filter="real-estate">Real Estate</button><button class="filter" data-filter="ai">AI Video</button><button class="filter" data-filter="motion">Motion & Editing</button></div>
-      <div class="carousel-shell reveal">
-        <button class="carousel-arrow carousel-prev" type="button" aria-label="Scroll to previous videos" disabled><span aria-hidden="true">‹</span></button>
-        <div class="carousel-viewport" id="workCarousel" tabindex="0" aria-label="Video portfolio carousel">
-          <div class="work-grid">
-<article class="work-card reveal featured-card" data-category="motion">
+<div class="section-head reveal"><div><div class="eyebrow">Selected projects</div><h2>Creative work.<br><span class="gold">Made to move.</span></h2></div><p>Explore my Dubai real estate films, editing transformations, motion graphics, AI video creations and showreel.</p></div>
+<div class="intro-feature reveal"><div class="project-heading"><div><div class="eyebrow">Featured / Personal Introduction</div><h3>Amol Intro</h3></div><p>A quick introduction to my creative style, video editing and motion design.</p></div><div class="intro-card-wrap"><article class="work-card reveal featured-card" data-category="motion">
           <div class="work-media has-video">
             <span class="work-chip">Featured Intro · 9:16</span>
             <video class="video-frame" controls preload="metadata" playsinline>
@@ -101,12 +99,82 @@
             <p>Personal creative intro showcasing my video editing, motion graphics and visual style.</p>
             <div class="work-meta"><span>Intro · Motion Graphics</span><span>FEATURED</span></div>
           </div>
+        </article></div></div>
+<div class="project-group reveal" id="real-estate-work"><div class="project-heading"><div><div class="eyebrow">01 / Selected Work</div><h3>Real Estate Videos</h3></div><p>Five selected Dubai property videos showcasing cinematic property storytelling.</p></div><div class="carousel-shell"><button class="carousel-arrow carousel-prev" type="button" aria-label="Scroll Real Estate Videos left" disabled><span aria-hidden="true">‹</span></button><div class="carousel-viewport" tabindex="0" aria-label="Real Estate Videos video carousel"><div class="work-grid">
+<article class="work-card reveal" data-category="real-estate">
+          <div class="work-media has-video">
+            <span class="work-chip">Aldar · 9:16</span>
+            <video class="video-frame" controls preload="metadata" playsinline>
+              <source src="https://raw.githubusercontent.com/amolnbhavsar-dev/portfolio/main/Aldar_Updatd.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
+          </div>
+          <div class="work-info">
+            <h3>Aldar Updated</h3>
+            <p>Aldar real estate video project.</p>
+            <div class="work-meta"><span>Real Estate · Video</span><span>NEW</span></div>
+          </div>
         </article>
 
+<article class="work-card reveal" data-category="real-estate">
+          <div class="work-media has-video">
+            <span class="work-chip">Dubai South · 9:16</span>
+            <video class="video-frame" controls preload="metadata" playsinline>
+              <source src="https://raw.githubusercontent.com/amolnbhavsar-dev/portfolio/main/Dubai%20South%20Corridor%20Shif.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
+          </div>
+          <div class="work-info">
+            <h3>Dubai South Corridor Shift</h3>
+            <p>Dubai South real estate video project.</p>
+            <div class="work-meta"><span>Real Estate · Video</span><span>NEW</span></div>
+          </div>
+        </article>
+
+<article class="work-card reveal" data-category="real-estate">
+          <div class="work-media has-video">
+            <span class="work-chip">Real Estate · 9:16</span>
+            <video class="video-frame" controls preload="metadata" playsinline>
+              <source src="https://raw.githubusercontent.com/amolnbhavsar-dev/portfolio/main/LILAC_DAMAC_Hills_1080x1920_Final.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
+          </div>
+          <div class="work-info">
+            <h3>Lilac at DAMAC Hills</h3>
+            <p>Property video showcasing Lilac at DAMAC Hills.</p>
+            <div class="work-meta"><span>Real Estate · Property Film</span><span>NEW</span></div>
+          </div>
+        </article>
+
+<article class="work-card reveal" data-category="real-estate">
+          <div class="work-media has-video">
+            <span class="work-chip">Real Estate · Property Video</span>
+            <video class="video-frame" controls preload="metadata" playsinline>
+              <source src="https://raw.githubusercontent.com/amolnbhavsar-dev/portfolio/main/Dubai%20Property.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
+          </div>
+          <div class="work-info">
+            <h3>Dubai Property</h3>
+            <p>Dubai real estate property video.</p>
+            <div class="work-meta"><span>Real Estate · Video</span><span>NEW</span></div>
+          </div>
+        </article>
+
+<article class="work-card reveal" data-category="real-estate">
+          <div class="work-media has-video">
+            <span class="work-chip">Video Project · 9:16</span>
+            <video class="video-frame" controls preload="metadata" playsinline><source src="https://raw.githubusercontent.com/amolnbhavsar-dev/portfolio/main/Danube_updated.mp4" type="video/mp4">Your browser does not support HTML video.</video>
+          </div>
+          <div class="work-info"><h3>Danube updated</h3><p>Danube real estate video project.</p><div class="work-meta"><span>Real Estate · Video</span><span>08</span></div></div>
+        </article>
+</div></div><button class="carousel-arrow carousel-next" type="button" aria-label="Scroll Real Estate Videos right"><span aria-hidden="true">›</span></button></div></div>
+<div class="project-group reveal" id="before-after-work"><div class="project-heading"><div><div class="eyebrow">02 / Selected Work</div><h3>Before & After Editing</h3></div><p>Original footage and finished edits, side by side in the project videos.</p></div><div class="carousel-shell"><button class="carousel-arrow carousel-prev" type="button" aria-label="Scroll Before & After Editing left" disabled><span aria-hidden="true">‹</span></button><div class="carousel-viewport" tabindex="0" aria-label="Before & After Editing video carousel"><div class="work-grid">
 <article class="work-card reveal" data-category="motion"><div class="work-media has-video"><span class="work-chip">Before & After · Edit</span><video class="video-frame" controls preload="metadata" playsinline><source src="Before%20After_Umar.mp4" type="video/mp4"></video><span class="play-mark">▶</span></div><div class="work-info"><h3>Before & After — Umar</h3><p>A visual transformation edit showing the impact of thoughtful editing and presentation.</p><div class="work-meta"><span>Editing · Transformation</span><span>03 / 05</span></div></div></article>
 
 <article class="work-card reveal" data-category="motion"><div class="work-media has-video"><span class="work-chip">Before & After · Edit</span><video class="video-frame" controls preload="metadata" playsinline><source src="Before%20After_Khalid%20sir_updated.mp4" type="video/mp4"></video><span class="play-mark">▶</span></div><div class="work-info"><h3>Before & After — Khalid Sir</h3><p>A before-and-after showcase focused on clean pacing, visual polish and final presentation.</p><div class="work-meta"><span>Editing · Transformation</span><span>04 / 05</span></div></div></article>
-
+</div></div><button class="carousel-arrow carousel-next" type="button" aria-label="Scroll Before & After Editing right"><span aria-hidden="true">›</span></button></div></div>
+<div class="project-group reveal" id="motion-work"><div class="project-heading"><div><div class="eyebrow">03 / Selected Work</div><h3>Motion Graphics</h3></div><p>Motion design, editing projects and animated property-location maps.</p></div><div class="carousel-shell"><button class="carousel-arrow carousel-prev" type="button" aria-label="Scroll Motion Graphics left" disabled><span aria-hidden="true">‹</span></button><div class="carousel-viewport" tabindex="0" aria-label="Motion Graphics video carousel"><div class="work-grid">
 <article class="work-card reveal" data-category="motion">
           <div class="work-media has-video">
             <span class="work-chip">Motion · 9:16</span>
@@ -169,147 +237,7 @@
           <div class="work-info"><h3>Office Commercial</h3><p>Commercial video.</p><div class="work-meta"><span>Commercial · Video</span><span>17</span></div></div>
         </article>
 
-<article class="work-card reveal" data-category="real-estate">
-          <div class="work-media has-video">
-            <span class="work-chip">Aldar · 9:16</span>
-            <video class="video-frame" controls preload="metadata" playsinline>
-              <source src="https://raw.githubusercontent.com/amolnbhavsar-dev/portfolio/main/Aldar_Updatd.mp4" type="video/mp4">
-              Your browser does not support HTML video.
-            </video>
-          </div>
-          <div class="work-info">
-            <h3>Aldar Updated</h3>
-            <p>Aldar real estate video project.</p>
-            <div class="work-meta"><span>Real Estate · Video</span><span>NEW</span></div>
-          </div>
-        </article>
-
-<article class="work-card reveal" data-category="real-estate">
-          <div class="work-media has-video">
-            <span class="work-chip">Dubai South · 9:16</span>
-            <video class="video-frame" controls preload="metadata" playsinline>
-              <source src="https://raw.githubusercontent.com/amolnbhavsar-dev/portfolio/main/Dubai%20South%20Corridor%20Shif.mp4" type="video/mp4">
-              Your browser does not support HTML video.
-            </video>
-          </div>
-          <div class="work-info">
-            <h3>Dubai South Corridor Shift</h3>
-            <p>Dubai South real estate video project.</p>
-            <div class="work-meta"><span>Real Estate · Video</span><span>NEW</span></div>
-          </div>
-        </article>
-
-<article class="work-card reveal" data-category="real-estate">
-          <div class="work-media has-video">
-            <span class="work-chip">Real Estate · 9:16</span>
-            <video class="video-frame" controls preload="metadata" playsinline>
-              <source src="https://raw.githubusercontent.com/amolnbhavsar-dev/portfolio/main/LILAC_DAMAC_Hills_1080x1920_Final.mp4" type="video/mp4">
-              Your browser does not support HTML video.
-            </video>
-          </div>
-          <div class="work-info">
-            <h3>Lilac at DAMAC Hills</h3>
-            <p>Property video showcasing Lilac at DAMAC Hills.</p>
-            <div class="work-meta"><span>Real Estate · Property Film</span><span>NEW</span></div>
-          </div>
-        </article>
-
-<article class="work-card reveal" data-category="real-estate">
-          <div class="work-media has-video">
-            <span class="work-chip">Real Estate · 9:16</span>
-            <video class="video-frame" controls preload="metadata" playsinline>
-              <source src="https://raw.githubusercontent.com/amolnbhavsar-dev/portfolio/main/cheapest_property_FINAL_HD.mp4" type="video/mp4">
-              Your browser does not support HTML video.
-            </video>
-          </div>
-          <div class="work-info">
-            <h3>Affordable Property</h3>
-            <p>Real estate video highlighting an affordable property opportunity.</p>
-            <div class="work-meta"><span>Real Estate · Property Video</span><span>NEW</span></div>
-          </div>
-        </article>
-
-<article class="work-card reveal" data-category="real-estate">
-          <div class="work-media has-video">
-            <span class="work-chip">Real Estate · Property Video</span>
-            <video class="video-frame" controls preload="metadata" playsinline>
-              <source src="https://raw.githubusercontent.com/amolnbhavsar-dev/portfolio/main/Dubai%20Property.mp4" type="video/mp4">
-              Your browser does not support HTML video.
-            </video>
-          </div>
-          <div class="work-info">
-            <h3>Dubai Property</h3>
-            <p>Dubai real estate property video.</p>
-            <div class="work-meta"><span>Real Estate · Video</span><span>NEW</span></div>
-          </div>
-        </article>
-
-<article class="work-card reveal" data-category="real-estate">
-          <div class="work-media has-video">
-            <span class="work-chip">Video Project · 9:16</span>
-            <video class="video-frame" controls preload="metadata" playsinline><source src="https://raw.githubusercontent.com/amolnbhavsar-dev/portfolio/main/Danube_updated.mp4" type="video/mp4">Your browser does not support HTML video.</video>
-          </div>
-          <div class="work-info"><h3>Danube updated</h3><p>Danube real estate video project.</p><div class="work-meta"><span>Real Estate · Video</span><span>08</span></div></div>
-        </article>
-
-<article class="work-card reveal" data-category="real-estate">
-          <div class="work-media has-video">
-            <span class="work-chip">Video Project · 9:16</span>
-            <video class="video-frame" controls preload="metadata" playsinline><source src="https://raw.githubusercontent.com/amolnbhavsar-dev/portfolio/main/Dubai.mp4" type="video/mp4">Your browser does not support HTML video.</video>
-          </div>
-          <div class="work-info"><h3>Dubai</h3><p>Dubai-focused video project.</p><div class="work-meta"><span>Dubai · Video</span><span>09</span></div></div>
-        </article>
-
-<article class="work-card reveal" data-category="real-estate">
-          <div class="work-media has-video">
-            <span class="work-chip">Video Project · 9:16</span>
-            <video class="video-frame" controls preload="metadata" playsinline>
-              <source src="https://raw.githubusercontent.com/amolnbhavsar-dev/portfolio/main/Aldar_Property.mp4" type="video/mp4">
-              Your browser does not support HTML video.
-            </video>
-          </div>
-          <div class="work-info"><h3>Aldar Property</h3><p>Aldar real estate property video project.</p><div class="work-meta"><span>Real Estate · Video</span><span>10</span></div></div>
-        </article>
-
-<article class="work-card reveal" data-category="real-estate">
-          <div class="work-media has-video">
-            <span class="work-chip">Video Project · 9:16</span>
-            <video class="video-frame" controls preload="metadata" playsinline>
-              <source src="https://raw.githubusercontent.com/amolnbhavsar-dev/portfolio/main/Rohit.mp4" type="video/mp4">
-              Your browser does not support HTML video.
-            </video>
-          </div>
-          <div class="work-info"><h3>Rohit</h3><p>Property video project for Rohit.</p><div class="work-meta"><span>Property · Video</span><span>12</span></div></div>
-        </article>
-
-<article class="work-card reveal" data-category="real-estate">
-          <div class="work-media has-video">
-            <span class="work-chip">Video Project · 9:16</span>
-            <video class="video-frame" controls preload="metadata" playsinline>
-              <source src="https://raw.githubusercontent.com/amolnbhavsar-dev/portfolio/main/Samad%20Palm%20spring.mp4" type="video/mp4">
-              Your browser does not support HTML video.
-            </video>
-          </div>
-          <div class="work-info"><h3>Samad Palm Spring</h3><p>Palm Spring real estate video project.</p><div class="work-meta"><span>Real Estate · Video</span><span>13</span></div></div>
-        </article>
-
-<article class="work-card reveal" data-category="real-estate">
-          <div class="work-media has-video">
-            <span class="work-chip">Video Project · 9:16</span>
-            <video class="video-frame" controls preload="metadata" playsinline>
-              <source src="https://raw.githubusercontent.com/amolnbhavsar-dev/portfolio/main/Palm_Springs.mp4" type="video/mp4">
-              Your browser does not support HTML video.
-            </video>
-          </div>
-          <div class="work-info"><h3>Palm Springs</h3><p>Palm Springs property video project.</p><div class="work-meta"><span>Real Estate · Video</span><span>14</span></div></div>
-        </article>
-
-<article class="work-card reveal" data-category="real-estate">
-          <div class="work-media has-video"><span class="work-chip">DAMAC Islands · 9:16</span><video class="video-frame" controls preload="metadata" playsinline><source src="https://raw.githubusercontent.com/amolnbhavsar-dev/portfolio/main/damac%20island%2005.mp4" type="video/mp4"></video></div>
-          <div class="work-info"><h3>DAMAC Islands 05</h3><p>Property video.</p><div class="work-meta"><span>Real Estate · Video</span><span>15</span></div></div>
-        </article>
-
-        <article class="work-card reveal" data-category="motion">
+<article class="work-card reveal" data-category="motion">
           <div class="work-media has-video">
             <span class="work-chip">Map Animation · 9:16</span>
             <video class="video-frame" controls preload="metadata" playsinline>
@@ -319,7 +247,8 @@
           </div>
           <div class="work-info"><h3>Palm Springs — Map Animation</h3><p>Animated property-location map sequence.</p><div class="work-meta"><span>Map Animation · Motion</span><span>NEW</span></div></div>
         </article>
-
+</div></div><button class="carousel-arrow carousel-next" type="button" aria-label="Scroll Motion Graphics right"><span aria-hidden="true">›</span></button></div></div>
+<div class="project-group reveal" id="ai-work"><div class="project-heading"><div><div class="eyebrow">04 / Selected Work</div><h3>AI Video Creation</h3></div><p>AI-led advertising and automation content. More CGI and presenter projects can be added as final videos are uploaded.</p></div><div class="carousel-shell"><button class="carousel-arrow carousel-prev" type="button" aria-label="Scroll AI Video Creation left" disabled><span aria-hidden="true">‹</span></button><div class="carousel-viewport" tabindex="0" aria-label="AI Video Creation video carousel"><div class="work-grid">
 <article class="work-card reveal" data-category="ai">
           <div class="work-media has-video">
             <span class="work-chip">Video Project · 9:16</span>
@@ -327,14 +256,14 @@
           </div>
           <div class="work-info"><h3>AI Automation</h3><p>AI automation video project.</p><div class="work-meta"><span>AI Video · Automation</span><span>06</span></div></div>
         </article>
-          </div>
-        </div>
-        <button class="carousel-arrow carousel-next" type="button" aria-label="Scroll to next videos"><span aria-hidden="true">›</span></button>
-      </div>
-      <p style="color:var(--muted);font-size:.72rem;margin-top:18px"><span aria-hidden="true">◎</span> Follow <a href="https://www.instagram.com/motion_graphics_with_ai/" target="_blank" rel="noopener" style="color:var(--gold2)">@motion_graphics_with_ai</a> for new Reels.</p>
-    </div></section>
+</div></div><button class="carousel-arrow carousel-next" type="button" aria-label="Scroll AI Video Creation right"><span aria-hidden="true">›</span></button></div></div>
+<div class="project-group reveal" id="showreel-work"><div class="project-heading"><div><div class="eyebrow">05 / Selected Work</div><h3>Showreel</h3></div><p>A focused 45–60-second overview of my strongest creative work.</p></div><div class="carousel-shell"><button class="carousel-arrow carousel-prev" type="button" aria-label="Scroll Showreel left" disabled><span aria-hidden="true">‹</span></button><div class="carousel-viewport" tabindex="0" aria-label="Showreel video carousel"><div class="work-grid">
+<article class="work-card reveal featured-card"><div class="work-media has-video"><span class="work-chip">Showreel · 45–60 sec</span><video class="video-frame" controls preload="metadata" playsinline><source src="Amol_Bhavsar_Showreel_v4.mp4" type="video/mp4"></video><span class="featured-ribbon">SHOWREEL</span></div><div class="work-info"><h3>Amol Bhavsar — Showreel</h3><p>A 45–60-second highlight of video editing, motion graphics, real estate visuals and AI video work.</p><div class="work-meta"><span>Showreel · Selected Work</span><span>FEATURED</span></div></div></article>
+</div></div><button class="carousel-arrow carousel-next" type="button" aria-label="Scroll Showreel right"><span aria-hidden="true">›</span></button></div></div>
+<p style="color:var(--muted);font-size:.72rem;margin-top:24px"><span aria-hidden="true">◎</span> Follow <a href="https://www.instagram.com/motion_graphics_with_ai/" target="_blank" rel="noopener" style="color:var(--gold2)">@motion_graphics_with_ai</a> for new Reels.</p>
+</div></section>
 
-    <section class="section" id="about"><div class="wrap about-grid">
+<section class="section" id="about"><div class="wrap about-grid">
       <div class="about-panel reveal"><div class="eyebrow">A little about me</div><img class="about-photo" src="https://raw.githubusercontent.com/amolnbhavsar-dev/portfolio/main/Amol%20Photo.jpg" alt="Amol Bhavsar professional portrait" loading="lazy"><div class="big-ab">AB.</div><h3 style="font:700 1.2rem Manrope;margin:15px 0 4px">Amol Bhavsar</h3><div style="color:var(--gold);font-size:.78rem">Video Editor · Motion Graphics · AI Video</div><p>Dubai, UAE<br>Marathi · Hindi · English</p></div>
       <div class="about-copy reveal"><div class="eyebrow">The creative behind the work</div><h3>Creative thinking.<br><span class="gold">Purposeful storytelling.</span></h3><p>I'm a Dubai-based visual creator working across videography, video editing, motion graphics and AI-powered content. I enjoy transforming ideas into polished visual stories that help brands communicate with clarity and impact.</p><p>I'm currently working as a Videographer & Video Editor at <strong>Homes 4 Life Real Estate, Dubai</strong>, creating property-focused video content and visual assets.</p><p>Whether it's a real estate film, a social media campaign or an AI-assisted commercial, my focus is always on strong visuals, clean execution and the message behind the edit.</p><div class="tags"><span class="tag">Visual Storytelling</span><span class="tag">Real Estate Marketing</span><span class="tag">Motion Design</span><span class="tag">AI-assisted Production</span><span class="tag">Social-first Content</span></div></div>
     </div></section>
@@ -369,37 +298,19 @@
     const navLinks=document.getElementById('navLinks');
     menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'✕':'☰'});
     navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰'}));
-    // Portfolio category filters
-    const workCards=[...document.querySelectorAll('.work-card')];
-    const workCarousel=document.getElementById('workCarousel');
-    const prevArrow=document.querySelector('.carousel-prev');
-    const nextArrow=document.querySelector('.carousel-next');
-    function updateCarouselArrows(){
-      if(!workCarousel)return;
-      const maxScroll=workCarousel.scrollWidth-workCarousel.clientWidth;
-      prevArrow.disabled=workCarousel.scrollLeft<=3;
-      nextArrow.disabled=workCarousel.scrollLeft>=maxScroll-3;
-    }
-    function scrollCarousel(direction){
-      const visibleCard=workCards.find(card=>!card.hidden);
-      if(!visibleCard)return;
-      const gap=parseFloat(getComputedStyle(workCarousel.querySelector('.work-grid')).columnGap)||14;
-      workCarousel.scrollBy({left:direction*(visibleCard.getBoundingClientRect().width+gap),behavior:'smooth'});
-    }
-    prevArrow.addEventListener('click',()=>scrollCarousel(-1));
-    nextArrow.addEventListener('click',()=>scrollCarousel(1));
-    workCarousel.addEventListener('scroll',updateCarouselArrows,{passive:true});
-    workCarousel.addEventListener('keydown',event=>{if(event.key==='ArrowRight'){event.preventDefault();scrollCarousel(1)}if(event.key==='ArrowLeft'){event.preventDefault();scrollCarousel(-1)}});
-    window.addEventListener('resize',updateCarouselArrows);
-    document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{
-      document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));
-      btn.classList.add('active');
-      const filter=btn.dataset.filter;
-      workCards.forEach(card=>{card.hidden=filter!=='all'&&card.dataset.category!==filter});
-      workCarousel.scrollTo({left:0,behavior:'smooth'});
-      requestAnimationFrame(updateCarouselArrows);
-    }));
-    requestAnimationFrame(updateCarouselArrows);
+    // Independent horizontal carousels for each portfolio category
+    document.querySelectorAll('.carousel-shell').forEach(shell=>{
+      const viewport=shell.querySelector('.carousel-viewport');
+      const prev=shell.querySelector('.carousel-prev');
+      const next=shell.querySelector('.carousel-next');
+      if(!viewport||!prev||!next)return;
+      const update=()=>{const max=viewport.scrollWidth-viewport.clientWidth;prev.disabled=viewport.scrollLeft<=3;next.disabled=viewport.scrollLeft>=max-3};
+      const move=direction=>{const card=viewport.querySelector('.work-card');if(!card)return;const gap=parseFloat(getComputedStyle(viewport.querySelector('.work-grid')).columnGap)||12;viewport.scrollBy({left:direction*(card.getBoundingClientRect().width+gap),behavior:'smooth'})};
+      prev.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+      viewport.addEventListener('scroll',update,{passive:true});
+      viewport.addEventListener('keydown',event=>{if(event.key==='ArrowRight'){event.preventDefault();move(1)}if(event.key==='ArrowLeft'){event.preventDefault();move(-1)}});
+      window.addEventListener('resize',update);requestAnimationFrame(update);
+    });
     // Subtle scroll reveal; content remains visible when reduced motion is requested
     const items=document.querySelectorAll('.reveal');
     if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});items.forEach(item=>observer.observe(item));}else{items.forEach(item=>item.classList.add('visible'));}
